@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Sign In</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        .container{
+            background:#fff;
+            width:350px;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        h2{
+            text-align:center;
+            margin-bottom:20px;
+            color:#333;
+        }
+
+        label{
+            display:block;
+            margin-bottom:6px;
+            font-weight:bold;
+            color:#555;
+        }
+
+        input{
+            width:100%;
+            padding:10px;
+            margin-bottom:18px;
+            border:1px solid #ccc;
+            border-radius:5px;
+            font-size:15px;
+        }
+
+        input:focus{
+            outline:none;
+            border-color:#007bff;
+        }
+
+        button{
+            width:100%;
+            padding:10px;
+            background:#007bff;
+            color:white;
+            border:none;
+            border-radius:5px;
+            font-size:16px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#0056b3;
+        }
+
+        .signup-link{
+            text-align:center;
+            margin-top:15px;
+        }
+
+        .signup-link a{
+            text-decoration:none;
+            color:#007bff;
+        }
+
+        .signup-link a:hover{
+            text-decoration:underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h2>User Sign In</h2>
+
+    <form action="UserSignIn.jsp" method="post">
+
+        <label>Login Username</label>
+        <input type="text" name="uname" placeholder="Enter Username" required>
+
+        <label>Login Password</label>
+        <input type="password" name="lpass" placeholder="Enter Password" required>
+
+        <button type="submit">Sign In</button>
+
+    </form>
+
+    <div class="signup-link">
+        Don't have an account?
+        <a href="UserSignUpForm.html">Sign Up</a>
+    </div>
+
+</div>
+
+</body>
+</html>
